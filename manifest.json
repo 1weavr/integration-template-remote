@@ -43,7 +43,7 @@
   },
   "actions": {
     "onMade": {},
-    "onFixed": {},
+    "onDone": {},
     "deployFacts": {}
   },
   "events": {
@@ -53,8 +53,8 @@
         "action": "onMade"
       },
       {
-        "type": "item.fixed",
-        "action": "onFixed"
+        "type": "item.done",
+        "action": "onDone"
       }
     ],
     "in": null

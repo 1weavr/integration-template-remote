@@ -14,7 +14,7 @@
       "projectId": "p_store",
       "title": "Sale badge overlaps the price",
       "description": "On narrow screens the red badge sits on top of the price.",
-      "status": "new",
+      "status": { "name": "New", "group": "todo" },
       "labels": [
         "ui"
       ],
